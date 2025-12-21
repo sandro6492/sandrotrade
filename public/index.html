@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trading Hub Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Trading Hub</h1>
+  <div id="lobbySection">
+    <h2>Lobbies</h2>
+    <ul id="lobbyList"></ul>
+    <input type="text" id="newLobbyName" placeholder="Neue Lobby erstellen">
+    <button id="createLobbyBtn">Erstellen</button>
+  </div>
+  <div id="chatSection" style="display: none;">
+    <h2 id="currentLobby"></h2>
+    <div id="nicknameSection">
+      <input type="text" id="nicknameInput" placeholder="Dein Nickname">
+      <button id="joinBtn">Beitreten</button>
+    </div>
+    <div id="chatContainer" style="display: none;">
+      <div id="messages"></div>
+      <input type="text" id="messageInput" placeholder="Nachricht...">
+      <button id="sendBtn">Senden</button>
+      <button id="leaveBtn">Verlassen</button>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
