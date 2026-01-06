@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #000000;
+  color: #00ff00;
+}
+
+h1, h2 {
+  color: #00ff00;
+}
+
+#lobbyList {
+  list-style: none;
+  padding: 0;
+}
+
+#lobbyList li {
+  margin: 5px 0;
+  padding: 10px;
+  border: 1px solid #00ff00;
+  background-color: #111111;
+  cursor: pointer;
+  color: #00ff00;
+}
+
+#lobbyList li:hover {
+  background-color: #222222;
+}
+
+input[type="text"] {
+  background-color: #333333;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 5px;
+  margin: 5px 0;
+}
+
+button {
+  background-color: #00ff00;
+  color: #000000;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00cc00;
+}
+
+#messages {
+  height: 300px;
+  overflow-y: scroll;
+  border: 1px solid #00ff00;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #111111;
+}
+
+.message {
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.message.own {
+  background-color: #004d00;
+  text-align: right;
+  color: #00ff00;
+}
+
+.message.other {
+  background-color: #333333;
+  color: #00ff00;
+}
